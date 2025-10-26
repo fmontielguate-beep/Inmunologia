@@ -1,0 +1,5 @@
+{
+  "name": "Immunology Quiz App",
+  "description": "An interactive quiz application for an Immunology and Allergy exam. It features timed questions, user authentication, a test mode, an admin panel to view scores, and the ability to generate a certificate of completion.",
+  "requestFramePermissions": []
+}
